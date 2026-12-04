@@ -1,9 +1,9 @@
 {
   "game": "sf6",
   "name": "Street Fighter 6",
-  "replays": 25831,
-  "players": 2432,
+  "replays": 25854,
+  "players": 2434,
   "characters": 32,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "engine": "v0.19.0"
 }
