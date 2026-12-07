@@ -1,13 +1,13 @@
 
 # SF6 pipeline report
 
-**25887 matches** parsed from 35553 uploads across 7 channels, plus 1065 from 1 index · 2434 players · ranked sides 22756/51774 (44.0%)
+**25907 matches** parsed from 35574 uploads across 7 channels, plus 1065 from 1 index · 2434 players · ranked sides 22781/51814 (44.0%)
 
 | channel | source | uploads | is-SF6 | parsed | of SF6 | ranked sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevel | highLevel | 5973 | 5973 | 5958 | 99.7% | 11500 |
-| fgcPlace | fgcPlace | 10524 | 9532 | 9345 | 98.0% | 11256 |
-| sfReplays | sfReplays | 7645 | 6646 | 6062 | 91.2% | 0 |
+| highLevel | highLevel | 5979 | 5979 | 5964 | 99.7% | 11512 |
+| fgcPlace | fgcPlace | 10532 | 9540 | 9353 | 98.0% | 11269 |
+| sfReplays | sfReplays | 7652 | 6653 | 6068 | 91.2% | 0 |
 | capcomFighters | capcomFighters | 8377 | 1983 | 1258 | 63.4% | 0 |
 | evoEvents | evoEvents | 2840 | 172 | 81 | 47.1% | 0 |
 | kingArena _(frozen — channel deleted, footage gone)_ | kingArenaOnline / kingArenaTournament | — | — | 2030 | — | 0 |
@@ -33,11 +33,11 @@ _not a failed one._
 
 Pending review: 9 (data/review-queue.json)
 
-Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2094
+Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2114
 
-Rank distribution (side appearances): Legend 20276 · Master 2466 · Diamond 14
+Rank distribution (side appearances): Legend 20298 · Master 2469 · Diamond 14
 
-Misses by reason: not-sf6 11054 · no-vs-title 1033 · shorts 255 · char-unresolved 126 · short-duration 104 · pre-launch 93 · bad-handle 27 · live-or-upcoming 1
+Misses by reason: not-sf6 11054 · no-vs-title 1034 · shorts 255 · char-unresolved 127 · short-duration 104 · pre-launch 93 · bad-handle 27
 
 ## Replay Theater cross-check
 
@@ -128,4 +128,4 @@ character disagreement.
 - `XVbwDKpGMoU` [fgcPlace] no-vs-title: SF6 ▰ PUNK (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 - `OietG9sXcAc` [fgcPlace] no-vs-title: SF6 ▰ KAKERU (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 
-_Generated 2026-12-06T16:25:00.904Z_
+_Generated 2026-12-07T20:47:45.633Z_
