@@ -1,15 +1,15 @@
 
 # SF6 pipeline report
 
-**25923 matches** parsed from 35591 uploads across 7 channels, plus 1065 from 1 index · 2435 players · ranked sides 22799/51846 (44.0%)
+**25942 matches** parsed from 35612 uploads across 7 channels, plus 1065 from 1 index · 2435 players · ranked sides 22823/51884 (44.0%)
 
 | channel | source | uploads | is-SF6 | parsed | of SF6 | ranked sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevel | highLevel | 5982 | 5982 | 5967 | 99.7% | 11518 |
-| fgcPlace | fgcPlace | 10539 | 9547 | 9360 | 98.0% | 11281 |
-| sfReplays | sfReplays | 7658 | 6659 | 6074 | 91.2% | 0 |
+| highLevel | highLevel | 5987 | 5987 | 5972 | 99.7% | 11528 |
+| fgcPlace | fgcPlace | 10547 | 9555 | 9368 | 98.0% | 11295 |
+| sfReplays | sfReplays | 7664 | 6665 | 6080 | 91.2% | 0 |
 | capcomFighters | capcomFighters | 8378 | 1984 | 1258 | 63.4% | 0 |
-| evoEvents | evoEvents | 2840 | 172 | 81 | 47.1% | 0 |
+| evoEvents | evoEvents | 2842 | 172 | 81 | 47.1% | 0 |
 | kingArena _(frozen — channel deleted, footage gone)_ | kingArenaOnline / kingArenaTournament | — | — | 2030 | — | 0 |
 | superFighters | superFighters | 194 | 193 | 88 | 45.6% | 0 |
 | replayTheater _(carried)_ | replayTheater | — | — | 1065 | — | 0 |
@@ -33,11 +33,11 @@ _not a failed one._
 
 Pending review: 9 (data/review-queue.json)
 
-Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2130
+Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2149
 
-Rank distribution (side appearances): Legend 20315 · Master 2470 · Diamond 14
+Rank distribution (side appearances): Legend 20336 · Master 2473 · Diamond 14
 
-Misses by reason: not-sf6 11054 · no-vs-title 1035 · shorts 255 · char-unresolved 127 · short-duration 104 · pre-launch 93 · bad-handle 27
+Misses by reason: not-sf6 11056 · no-vs-title 1035 · shorts 255 · char-unresolved 127 · short-duration 104 · pre-launch 93 · bad-handle 27
 
 ## Replay Theater cross-check
 
@@ -128,4 +128,4 @@ character disagreement.
 - `XVbwDKpGMoU` [fgcPlace] no-vs-title: SF6 ▰ PUNK (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 - `OietG9sXcAc` [fgcPlace] no-vs-title: SF6 ▰ KAKERU (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 
-_Generated 2026-12-08T19:33:33.437Z_
+_Generated 2026-12-09T22:27:40.100Z_
