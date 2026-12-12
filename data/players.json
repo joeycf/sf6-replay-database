@@ -3053,7 +3053,7 @@
   },
   {
     "id": "erua",
-    "handle": "ERUA"
+    "handle": "Erua"
   },
   {
     "id": "espy",
@@ -4508,6 +4508,10 @@
   {
     "id": "hrspx",
     "handle": "HRSPX"
+  },
+  {
+    "id": "huang-xuanchen",
+    "handle": "HUANG XUANCHEN"
   },
   {
     "id": "humanaheatbox",
@@ -7472,6 +7476,10 @@
   {
     "id": "misobura",
     "handle": "MISOBURA"
+  },
+  {
+    "id": "misopura",
+    "handle": "Misopura"
   },
   {
     "id": "mister-cimson",
