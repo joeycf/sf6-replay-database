@@ -1,13 +1,13 @@
 
 # SF6 pipeline report
 
-**26064 matches** parsed from 35739 uploads across 7 channels, plus 1065 from 1 index · 2443 players · ranked sides 22974/52128 (44.1%)
+**26080 matches** parsed from 35755 uploads across 7 channels, plus 1065 from 1 index · 2443 players · ranked sides 22996/52160 (44.1%)
 
 | channel | source | uploads | is-SF6 | parsed | of SF6 | ranked sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevel | highLevel | 6011 | 6011 | 5996 | 99.8% | 11576 |
-| fgcPlace | fgcPlace | 10600 | 9608 | 9421 | 98.1% | 11398 |
-| sfReplays | sfReplays | 7709 | 6710 | 6125 | 91.3% | 0 |
+| highLevel | highLevel | 6015 | 6015 | 6000 | 99.8% | 11584 |
+| fgcPlace | fgcPlace | 10607 | 9615 | 9428 | 98.1% | 11412 |
+| sfReplays | sfReplays | 7714 | 6715 | 6130 | 91.3% | 0 |
 | capcomFighters | capcomFighters | 8380 | 1986 | 1258 | 63.3% | 0 |
 | evoEvents | evoEvents | 2845 | 172 | 81 | 47.1% | 0 |
 | kingArena _(frozen — channel deleted, footage gone)_ | kingArenaOnline / kingArenaTournament | — | — | 2030 | — | 0 |
@@ -33,9 +33,9 @@ _not a failed one._
 
 Pending review: 9 (data/review-queue.json)
 
-Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2271
+Seasons: S1 6225 · S2 8022 · S3 9546 · S4 2287
 
-Rank distribution (side appearances): Legend 20470 · Master 2490 · Diamond 14
+Rank distribution (side appearances): Legend 20491 · Master 2491 · Diamond 14
 
 Misses by reason: not-sf6 11059 · no-vs-title 1037 · shorts 255 · char-unresolved 127 · short-duration 104 · pre-launch 93 · bad-handle 27
 
@@ -128,4 +128,4 @@ character disagreement.
 - `XVbwDKpGMoU` [fgcPlace] no-vs-title: SF6 ▰ PUNK (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 - `OietG9sXcAc` [fgcPlace] no-vs-title: SF6 ▰ KAKERU (C. Viper) ▰ Street Fighter 6 C. Viper Day One
 
-_Generated 2026-12-17T14:22:47.200Z_
+_Generated 2026-12-18T13:54:02.142Z_
