@@ -415,6 +415,10 @@
     "handle": "Allidar"
   },
   {
+    "id": "alonso-f",
+    "handle": "ALONSO F"
+  },
+  {
     "id": "alphen",
     "handle": "Alphen",
     "featured": true,
@@ -4376,7 +4380,7 @@
   },
   {
     "id": "hiramasa",
-    "handle": "HIRAMASA"
+    "handle": "Hiramasa"
   },
   {
     "id": "hirokami",
@@ -7897,8 +7901,8 @@
     "handle": "Mystic"
   },
   {
-    "id": "mysticsmash",
-    "handle": "MysticSmash",
+    "id": "mystic-smash",
+    "handle": "Mystic Smash",
     "featured": true,
     "extra": {
       "titles": [
