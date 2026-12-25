@@ -1,48 +1,48 @@
 {
   "totals": {
-    "replays": 26175,
+    "replays": 26191,
     "characters": 32,
-    "players": 2445,
+    "players": 2446,
     "byPatch": {
       "S1": 6225,
       "S2": 8022,
       "S3": 9546,
-      "S4": 2382
+      "S4": 2398
     }
   },
   "characterUsage": {
-    "aki": 1283,
+    "aki": 1285,
     "akuma": 4076,
     "alex": 883,
-    "arjun": 455,
+    "arjun": 460,
     "bison": 2116,
-    "blanka": 1387,
+    "blanka": 1388,
     "cammy": 2040,
-    "chunli": 1501,
-    "deejay": 1302,
+    "chunli": 1503,
+    "deejay": 1303,
     "dhalsim": 1725,
     "ed": 1891,
     "elena": 668,
-    "guile": 2037,
-    "honda": 1035,
-    "ingrid": 471,
-    "jamie": 1030,
-    "jp": 2102,
-    "juri": 1388,
-    "ken": 3800,
-    "kimberly": 740,
+    "guile": 2040,
+    "honda": 1036,
+    "ingrid": 472,
+    "jamie": 1032,
+    "jp": 2103,
+    "juri": 1389,
+    "ken": 3801,
+    "kimberly": 742,
     "lily": 673,
-    "luke": 2105,
+    "luke": 2107,
     "mai": 1908,
     "manon": 1134,
-    "marisa": 1286,
+    "marisa": 1287,
     "rashid": 1530,
-    "ryu": 3097,
+    "ryu": 3098,
     "sagat": 1943,
     "terry": 1508,
     "viper": 830,
-    "yasmine": 258,
-    "zangief": 4188
+    "yasmine": 260,
+    "zangief": 4191
   },
   "byPatchUsage": {
     "S1": {
@@ -128,38 +128,38 @@
       "zangief": 1267
     },
     "S4": {
-      "aki": 76,
+      "aki": 78,
       "akuma": 276,
       "alex": 216,
-      "arjun": 455,
+      "arjun": 460,
       "bison": 100,
-      "blanka": 68,
+      "blanka": 69,
       "cammy": 132,
-      "chunli": 91,
-      "deejay": 83,
+      "chunli": 93,
+      "deejay": 84,
       "dhalsim": 168,
       "ed": 68,
       "elena": 105,
-      "guile": 173,
-      "honda": 90,
-      "ingrid": 113,
-      "jamie": 147,
-      "jp": 81,
-      "juri": 82,
-      "ken": 221,
-      "kimberly": 81,
+      "guile": 176,
+      "honda": 91,
+      "ingrid": 114,
+      "jamie": 149,
+      "jp": 82,
+      "juri": 83,
+      "ken": 222,
+      "kimberly": 83,
       "lily": 33,
-      "luke": 294,
+      "luke": 296,
       "mai": 126,
       "manon": 53,
-      "marisa": 60,
+      "marisa": 61,
       "rashid": 71,
-      "ryu": 281,
+      "ryu": 282,
       "sagat": 261,
       "terry": 133,
       "viper": 168,
-      "yasmine": 258,
-      "zangief": 200
+      "yasmine": 260,
+      "zangief": 203
     }
   },
   "playerCharacters": {
@@ -183,7 +183,7 @@
     },
     "2bassa": {
       "cammy": 35,
-      "juri": 74,
+      "juri": 75,
       "mai": 8,
       "ryu": 1
     },
@@ -410,7 +410,7 @@
       "cammy": 3,
       "elena": 21,
       "ken": 2,
-      "kimberly": 3,
+      "kimberly": 4,
       "mai": 4,
       "manon": 370,
       "terry": 42
@@ -1787,7 +1787,7 @@
       "jp": 5
     },
     "dodogama": {
-      "chunli": 4
+      "chunli": 6
     },
     "dodogamaru": {
       "chunli": 19
@@ -2628,7 +2628,7 @@
       "rashid": 18
     },
     "gust": {
-      "honda": 1
+      "honda": 2
     },
     "gustc": {
       "honda": 2
@@ -2784,7 +2784,7 @@
       "luke": 2
     },
     "hawkfgc": {
-      "yasmine": 5
+      "yasmine": 6
     },
     "haya880": {
       "zangief": 1
@@ -2881,7 +2881,7 @@
       "elena": 1
     },
     "higuchi": {
-      "guile": 640,
+      "guile": 642,
       "ingrid": 4,
       "mai": 3,
       "sagat": 2,
@@ -2897,7 +2897,7 @@
       "aki": 1
     },
     "hikaru": {
-      "aki": 575,
+      "aki": 577,
       "arjun": 85,
       "blanka": 24,
       "ed": 1,
@@ -2924,10 +2924,11 @@
     },
     "hinao": {
       "akuma": 35,
+      "arjun": 1,
       "ed": 2,
       "ingrid": 53,
       "ken": 1,
-      "luke": 154,
+      "luke": 156,
       "ryu": 144,
       "sagat": 111,
       "terry": 10
@@ -3053,6 +3054,9 @@
     },
     "humanheatbox": {
       "blanka": 1
+    },
+    "hung": {
+      "marisa": 1
     },
     "hungbee": {
       "lily": 1
@@ -3273,7 +3277,7 @@
       "bison": 1,
       "honda": 1,
       "marisa": 260,
-      "zangief": 946
+      "zangief": 947
     },
     "itazan-kichipa": {
       "zangief": 1
@@ -3506,7 +3510,7 @@
       "dhalsim": 2
     },
     "john-takeuchi": {
-      "jamie": 179,
+      "jamie": 181,
       "mai": 4,
       "rashid": 230
     },
@@ -3609,7 +3613,7 @@
       "alex": 11,
       "marisa": 1,
       "sagat": 1,
-      "zangief": 328
+      "zangief": 329
     },
     "juniorleo": {
       "cammy": 5
@@ -3716,7 +3720,7 @@
       "blanka": 1
     },
     "kamaitachi": {
-      "guile": 1
+      "guile": 2
     },
     "kami": {
       "akuma": 6,
@@ -4183,7 +4187,7 @@
       "ingrid": 5
     },
     "kurapop": {
-      "ingrid": 28
+      "ingrid": 29
     },
     "kurita-oyakata": {
       "manon": 1
@@ -4356,7 +4360,7 @@
       "ken": 1,
       "luke": 66,
       "mai": 86,
-      "ryu": 1,
+      "ryu": 2,
       "terry": 162,
       "viper": 1
     },
@@ -4556,7 +4560,7 @@
     },
     "m1ng": {
       "ingrid": 8,
-      "jp": 11
+      "jp": 12
     },
     "m1ogz": {
       "honda": 1
@@ -4675,7 +4679,7 @@
       "ken": 1
     },
     "mano": {
-      "arjun": 6
+      "arjun": 8
     },
     "maris": {
       "aki": 1
@@ -4801,7 +4805,7 @@
       "deejay": 1,
       "jamie": 1,
       "jp": 9,
-      "ken": 1,
+      "ken": 2,
       "kimberly": 1,
       "lily": 1,
       "luke": 75,
@@ -4930,7 +4934,7 @@
       "lily": 1
     },
     "miso": {
-      "arjun": 8
+      "arjun": 9
     },
     "misobura": {
       "arjun": 4
@@ -4959,7 +4963,7 @@
       "dhalsim": 1
     },
     "mistmail": {
-      "kimberly": 13
+      "kimberly": 14
     },
     "mita": {
       "jp": 1
@@ -7023,7 +7027,7 @@
       "elena": 1,
       "kimberly": 56,
       "mai": 8,
-      "yasmine": 10
+      "yasmine": 11
     },
     "shinjuku": {
       "elena": 7
@@ -7131,7 +7135,7 @@
       "kimberly": 7
     },
     "shuzo": {
-      "deejay": 6
+      "deejay": 7
     },
     "si-anik": {
       "akuma": 1,
@@ -7431,7 +7435,7 @@
       "kimberly": 1
     },
     "suisenri": {
-      "arjun": 33,
+      "arjun": 34,
       "ryu": 1,
       "yasmine": 5
     },
@@ -7487,7 +7491,7 @@
       "viper": 1
     },
     "susa": {
-      "blanka": 8
+      "blanka": 9
     },
     "sushi-heaven": {
       "jp": 1
@@ -8761,7 +8765,7 @@
       "akuma": 1,
       "alex": 8,
       "arjun": 9,
-      "zangief": 147
+      "zangief": 148
     },
     "zangief-bolaod": {
       "zangief": 2
