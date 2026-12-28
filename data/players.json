@@ -2624,6 +2624,10 @@
     }
   },
   {
+    "id": "doruken",
+    "handle": "Doruken"
+  },
+  {
     "id": "dosuko",
     "handle": "Dosuko"
   },
@@ -5378,6 +5382,10 @@
   {
     "id": "julio-fuentes",
     "handle": "Julio Fuentes"
+  },
+  {
+    "id": "jumbo",
+    "handle": "JUMBO"
   },
   {
     "id": "jumbo-turbo-mongee-sr",
@@ -8286,6 +8294,10 @@
     "handle": "Nightokid"
   },
   {
+    "id": "nikochin",
+    "handle": "Nikochin"
+  },
+  {
     "id": "nikthegit",
     "handle": "NikTheGit"
   },
@@ -9664,6 +9676,10 @@
   {
     "id": "realmf",
     "handle": "RealMF"
+  },
+  {
+    "id": "rean-schwarzer",
+    "handle": "REAN SCHWARZER"
   },
   {
     "id": "rebecca",
