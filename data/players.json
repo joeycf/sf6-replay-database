@@ -3096,6 +3096,10 @@
     "handle": "EVAN"
   },
   {
+    "id": "every",
+    "handle": "EVERY"
+  },
+  {
     "id": "evil-yoshi",
     "handle": "Evil Yoshi"
   },
@@ -3445,6 +3449,10 @@
   {
     "id": "fuddo",
     "handle": "Fuddo"
+  },
+  {
+    "id": "fudge",
+    "handle": "FUDGE"
   },
   {
     "id": "fujii",
@@ -9714,6 +9722,10 @@
     "handle": "Redbull Gachikun"
   },
   {
+    "id": "reia",
+    "handle": "REIA"
+  },
+  {
     "id": "reizu",
     "handle": "Reizu"
   },
@@ -11437,7 +11449,7 @@
   },
   {
     "id": "susuoka",
-    "handle": "SUSUOKA"
+    "handle": "Susuoka"
   },
   {
     "id": "suyji",
