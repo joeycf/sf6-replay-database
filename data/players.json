@@ -2873,7 +2873,7 @@
   },
   {
     "id": "el-fuerte",
-    "handle": "EL FUERTE"
+    "handle": "El Fuerte"
   },
   {
     "id": "elchacotay",
@@ -8298,6 +8298,10 @@
     "handle": "Nezu"
   },
   {
+    "id": "nicochin",
+    "handle": "Nicochin"
+  },
+  {
     "id": "nicolas",
     "handle": "NICOLAS"
   },
@@ -9147,6 +9151,10 @@
   {
     "id": "pingutaro",
     "handle": "Pingutaro"
+  },
+  {
+    "id": "pinkstar",
+    "handle": "PINKSTAR"
   },
   {
     "id": "pipokun",
